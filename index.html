@@ -1,0 +1,220 @@
+<!DOCTYPE html> <!---tipo do documento---->
+<html lang="pt-BR"> <!---idioma--->
+<head>
+    <meta charset="UTF-8"> <!--- Caracteries especiais formato--->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAMESTDS262N</title> <!---Titulo na aba do navegador--->
+    <!---NAO ESQUECA DE CHAMAR O STYLE AQUI!!!--->
+    <link rel = "stylesheet" href = "style.css">
+</head>
+<body>
+    <!---CABECALHO: APRESENTA IDENTIDADE DO SITE--->
+    <header>
+        <h1> NIGOLINO STORE 262N 👾 </h1>
+        <!-- <h3> Só produto original </h3>
+        <h6> Compre agora que que você nao terá outra chance </h6>   -->
+        <h2> Senac São Leopoldo | Tecnologia 🎮 </h2>
+    </header>
+    <!---CONTEUDO PRINCIPAL--->
+    <main>
+        <h2> Jogos Na Black Fraude 🔥</h2>
+        <!---CATÁLOGO: AGRUPA OS PRODUTOS DA LOJA--->
+        <section class = "catalogo">
+            <!---
+            Cada article representa um produto.
+            class: permite aplicar o estilo do css(referência)
+            source: indica o caminho da imagem (fonte)
+            alt: descreve a imagem
+            onclick: execute uma função JS ao clicar
+            id: identifica um elemento único no HTML
+            --->
+            
+            <!---PRODUTO 1 | Indice 0--->
+            <article class = "produto">
+                <img src = "imagens/gowrag.jpg" alt = "God of War: Ragnarok">
+                <h3> God of War: Ragnarok </h3>
+                <p class = "preco"> R$229,99 </p>
+                <!---CONTROLES PARA ALTERAR A QUANTIDADE DO PRODUTO--->
+                <div class = "quantidade">
+                    <button onclick = "removerJogo(0)"> - </button>
+                        <!---QUANTIDADE ATUALIZADA PELO JS--->
+                        <span id = "qtd0"> 0 </span>
+                        <!---Adiciona uma unidade do jogo--->
+                        <button onclick = "adicionarJogo(0)"> + </button>
+                </div>
+            </article>
+            <!---TERMINOU O JOGO 1--->
+            
+            <!---PRODUTO 2 | Indice 1--->
+            <article class = "produto">
+                <img src = "imagens/cyberpunk.jpg" alt = "Cyberpunk 2077">
+                <h3> Cyberpunk 2077 </h3>
+                <p class = "preco"> R$189,99 </p>
+                <!---CONTROLES PARA ALTERAR A QUANTIDADE DO PRODUTO--->
+                <div class = "quantidade">
+                    <button onclick = "removerJogo(1)"> - </button>
+                        <!---QUANTIDADE ATUALIZADA PELO JS--->
+                        <span id = "qtd1"> 0 </span>
+                        <!---Adiciona uma unidade do jogo--->
+                        <button onclick = "adicionarJogo(1)"> + </button>
+                </div>
+            </article>
+            <!---TERMINOU O JOGO 2--->
+            
+            <!---PRODUTO 3 | Indice 2--->
+            <article class = "produto">
+                <img src = "imagens/gow.jpg" alt = "God of War">
+                <h3> God of War </h3>
+                <p class = "preco"> R$109,99 </p>
+                <!---CONTROLES PARA ALTERAR A QUANTIDADE DO PRODUTO--->
+                <div class = "quantidade">
+                    <button onclick = "removerJogo(2)"> - </button>
+                        <!---QUANTIDADE ATUALIZADA PELO JS--->
+                        <span id = "qtd2"> 0 </span>
+                        <!---Adiciona uma unidade do jogo--->
+                        <button onclick = "adicionarJogo(2)"> + </button>
+                </div>
+            </article>
+            <!---TERMINOU O JOGO 3--->
+            
+            <!---PRODUTO 4 | Indice 3--->
+            <article class = "produto">
+                <img src = "imagens/spiderman.jpg" alt = "Spider-man 2">
+                <h3> Spider-man 2 </h3>
+                <p class = "preco"> R$149,99 </p>
+                <!---CONTROLES PARA ALTERAR A QUANTIDADE DO PRODUTO--->
+                <div class = "quantidade">
+                    <button onclick = "removerJogo(3)"> - </button>
+                        <!---QUANTIDADE ATUALIZADA PELO JS--->
+                        <span id = "qtd3"> 0 </span>
+                        <!---Adiciona uma unidade do jogo--->
+                        <button onclick = "adicionarJogo(3)"> + </button>
+                </div>
+            </article>
+            <!---TERMINOU O JOGO 4--->
+            
+            <!---PRODUTO 5 | Indice 4--->
+            <article class = "produto">
+                <img src = "imagens/tlou.jpg" alt = "The Last of Us">
+                <h3> The Last of Us </h3>
+                <p class = "preco"> R$159,99 </p>
+                <!---CONTROLES PARA ALTERAR A QUANTIDADE DO PRODUTO--->
+                <div class = "quantidade">
+                    <button onclick = "removerJogo(4)"> - </button>
+                        <!---QUANTIDADE ATUALIZADA PELO JS--->
+                        <span id = "qtd4"> 0 </span>
+                        <!---Adiciona uma unidade do jogo--->
+                        <button onclick = "adicionarJogo(4)"> + </button>
+                </div>
+            </article>
+            <!---TERMINOU O JOGO 5--->
+            
+            <!---PRODUTO 6 | Indice 5--->
+            <article class = "produto">
+                <img src = "imagens/reddead.jpg" alt = "Red Dead Redemption 2">
+                <h3> Red Dead Redemption 2 </h3>
+                <p class = "preco"> R$99,99 </p>
+                <!---CONTROLES PARA ALTERAR A QUANTIDADE DO PRODUTO--->
+                <div class = "quantidade">
+                    <button onclick = "removerJogo(5)"> - </button>
+                        <!---QUANTIDADE ATUALIZADA PELO JS--->
+                        <span id = "qtd5"> 0 </span>
+                        <!---Adiciona uma unidade do jogo--->
+                        <button onclick = "adicionarJogo(5)"> + </button>
+                </div>
+            </article>
+            <!---TERMINOU O JOGO 6--->
+
+            <!---PRODUTO 7 | Indice 6--->
+            <article class = "produto">
+                <img src = "imagens/re2.jpg" alt = "Resident Evil 2 Remake">
+                <h3> Resident Evil 2 Remake </h3>
+                <p class = "preco"> R$139,99 </p>
+                <!---CONTROLES PARA ALTERAR A QUANTIDADE DO PRODUTO--->
+                <div class = "quantidade">
+                    <button onclick = "removerJogo(6)"> - </button>
+                        <!---QUANTIDADE ATUALIZADA PELO JS--->
+                        <span id = "qtd6"> 0 </span>
+                        <!---Adiciona uma unidade do jogo--->
+                        <button onclick = "adicionarJogo(6)"> + </button>
+                </div>
+            </article>
+            <!---TERMINOU O JOGO 7--->
+
+            <!---PRODUTO 8 | Indice 7--->
+            <article class = "produto">
+                <img src = "imagens/gta6.jpg" alt = "GTA VI">
+                <h3> GTA VI </h3>
+                <p class = "preco"> R$549,99 </p>
+                <!---CONTROLES PARA ALTERAR A QUANTIDADE DO PRODUTO--->
+                <div class = "quantidade">
+                    <button onclick = "removerJogo(7)"> - </button>
+                        <!---QUANTIDADE ATUALIZADA PELO JS--->
+                        <span id = "qtd7"> 0 </span>
+                        <!---Adiciona uma unidade do jogo--->
+                        <button onclick = "adicionarJogo(7)"> + </button>
+                </div>
+            </article>
+            <!---TERMINOU O JOGO 8--->
+
+            <!---PRODUTO 9 | Indice 8--->
+            <article class = "produto">
+                <img src = "imagens/asseto.jpg" alt = "Assetto Corsa">
+                <h3> Assetto Corsa </h3>
+                <p class = "preco"> R$79,99 </p>
+                <!---CONTROLES PARA ALTERAR A QUANTIDADE DO PRODUTO--->
+                <div class = "quantidade">
+                    <button onclick = "removerJogo(8)"> - </button>
+                        <!---QUANTIDADE ATUALIZADA PELO JS--->
+                        <span id = "qtd8"> 0 </span>
+                        <!---Adiciona uma unidade do jogo--->
+                        <button onclick = "adicionarJogo(8)"> + </button>
+                </div>
+            </article>
+            <!---TERMINOU O JOGO 9--->
+
+        </section>
+        <!---CARINHO DE COMPRAS--->
+        <section class = "carrinho"> 
+            <h1> 🛒 Carrinho de compras </h1>
+            <!---Listas preenchidas pelo JS com os jogos selecionados--->
+            <ul id = "lista"></ul>
+            <!---Campo para digitar o cupom de desconto--->
+            <label for = "cupom"> Cupom Promocional (NIG10) </label>
+            <!---oninput - executa a função sempre que o usúario digita--->
+            <input 
+            id = "cupom"
+            type = "text"
+            oninput = "atualizarTela()"
+            placeholder = "Digite o Cupom irmão"
+            >
+            <!---Exibe a mensagem de validação do cupom--->
+            <p id = "avisoCupom"> </p>
+            <!---Seleção da forma de pagamento--->
+            <label for = "pagamento"> Forma de Pagamento </label>
+            <!---onchange - executa a função quando a opção é alterada--->
+            <select id = "pagamento" onchange = "atualizarTela()">
+                <option value = "pix"> Pix (10% de desconto) </option>
+                <option value = "credito"> Cartão de Crédito </option>
+                <option value = "débito"> Cartão de Débito </option>
+            </select>
+            <!---Valores calculados e atualizados pelo JS--->
+            <p> Subtotal: <strong id = "subtotal"> </strong> </p>
+            <p> Desconto: <strong id = "total"> </strong> </p>
+            <p class = "total"> Total: <strong id = "total"> </strong> </p>
+            <!---Executa a função para finalizar a compra--->
+            <button onclick = "finalizarCompra()"> Finalizar compra </button>
+            <!---Executar a função responsável por zerar o carrinho--->
+            <button class = "secundario" onclick = "limparCarinho()">
+                 Limpar carrinho 
+            </button>
+            <!---Rodapé: informações complementares do site--->
+            <footer>
+                Projeto para aplicar os conhecimentos da UC2.
+            </footer>
+            <!---Colocar a chamada do JS aqui--->
+            
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,176 @@
+/*Folha de estilos*/
+/*CSS(Cascading style Sgeets)| Folha de estilo em cascata*/
+
+/*1. CONFIGURAÇOES GERAIS*/
+/* O seletor universal(*) aplica estilos a todos os elementos.*/
+
+*{
+    /* inclui o preenchimento e as bordas no tamanho de elemento */
+    box-sizing: border-box;
+}
+
+/* Define a aparência geral da página */
+
+body{
+    margin: 0; /* Remove a margem padrão*/
+    font-family: 'Times New Roman', Times, serif; /* Define a fonte do texto */
+    background: #0B0E14; /* Cor do fundo da pagina */
+    color: #001c64 /* Cor da fonte */
+}
+
+/* Header */
+
+header{
+    background: #101724; /* Cor de fundo do cabeçalho */
+    text-align: center ; /* Centraliza os textos */
+    padding: 32px 16px; /* Espaçamento */
+}
+
+/* Main */
+
+main{
+    max-width: 1000px; /* Define a largura máxima do conteúdo */
+    margin: auto; /* Centraliza o conteúdo horizalmente */
+    padding: 20px; /* Adiciona o espaçamento interno */
+}
+
+/* CSS Grid */
+/* O CSS GRID permite organizar elementos em linhas e colunas. Neste projeto, os produtos serão destribuidos em três colunas de tamanhos iguais. */
+
+.catalogo{
+    display: grid; /* Ativa o CSS Grid */
+    grid-template-columns: repeat(3, 1fr); /* Cria três colunas iguais */
+    gap: 16px; /* Espaço entre os produtos */
+}
+
+/* Cards dos produtos */
+
+/* Podemos utilizar uma virgula para aplicar as mesmas propriedades CSS a diferentes seletores */
+
+.produto,
+.carrinho{
+    background:  #181e2c; /* Cor de fundo dos cars */
+    border-radius: 12px; /* Arredonda os cantos */
+    padding: 16px; /* Espaçamento interno */
+}
+
+/* Configuração das imagens do jogos */
+
+.produto img{
+    width: 100%; /* Ocupa toda a largura disponível */
+    max-height: 800px; /* Limita a altura da imagem */
+    object-fit: contain; /* Preserva a proporção sem cortar a imagem */
+}
+
+/* Preços e valor total */
+
+.preco,
+.total{
+    color: #002584; /* Destaca os valores em azul */
+    font-size: 1.3rem; /* Aumenta o tamanho do texto */
+    font-weight: bold; /* Aplica negrito */
+}
+
+/* FLEXBOX */
+
+.quantidade{
+    display: flex; /* Ativa o flexbox - deixa fléxivel */
+    align-items: center; /* Alinhamento central */
+    justify-items: space-between; /* Distribui os itens horizontalmente */
+    gap: 12px; /* Define os espaços entre os elementos */
+}
+
+/* Estilo de botões */
+
+button{
+    background: #00205a; /* Cor dos botões */
+    columns: #000; /* Cor do texto */
+    border: 0; /* Remove a borda padrão */
+    border-radius: 8px; /* Arredonda os cantos */
+    padding: 12px; /* Espaçamento interno */
+    cursor: pointer; /* Transforma o cursor em mão */
+    font-size: 1rem; /* Define o tamanho do texto */
+}
+
+/* A psseudoclasse: hover aplica um estilo quando o usuário posiciona o mouse sobre o elemento */
+
+button:hover{
+    background: #373737; /* Quando passar o mouse no botão muda a cor */
+}
+
+/* Estilo para botão secundário */
+
+.secundario{
+    background: #272727;
+}
+
+/* Acessibilidade e navegação */
+
+/* A psseudoclasse: focus-visible destaca os elementos que recebem foco visível, especialmente durante a navegação utilizando a tecla TAB */
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible{
+    outline: 3px solid #676767; /* Adiciona um contorno */
+}
+
+/* Carrinho de compras */
+
+.carrinho{
+    /* Cria um espaço entre catálogo */
+    margin-top: 20px;
+}
+
+/* Formulários */
+
+label{
+    display: block; /* Faz o rótulo ocupar uma linha própria */
+    margin-top: 16px; /* Espaçamento superior */
+    margin-bottom: 6px; /* Espaçamento inferior */
+}
+
+/* 
+Input -> Campo de entrada de dados
+Select -> Campo de seleção de opções
+*/
+
+input,
+select{
+    width: 100%; /* Ocupa toda a largura disponível */
+    padding: 12px; /* Espaçamento interno */
+    border-radius: 8px; /* Arredonda os cantos */
+    border: 1px solid #aaa; /* Adiciona um borda */
+    font-size: 1rem; /* Define o tamanho do texto */
+}
+
+/* RODAPÉ */
+
+footer{
+    text-align: center; /* Centraliza o texto do rodapé */
+    padding: 20px; /* Adiciona espaçamento interno */
+    color: #001c64; /* Define a cor do texto */
+}
+
+/* RESPONSIVIDADE */
+
+/* 
+As Medias Queries permitem adptar o layout de acordo com o tamanho da tela do dispositivo
+Computadores: 3 colunas
+Tablets: 2 colunas
+Celulares: 1 coluna
+Telas com largura de até 700 pixels
+*/
+
+@media(max-width: 700px){
+    .catalogo{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Telas com larguras de até 400 pixels */
+
+@media(max-width: 400px){
+    .catalogo{
+        grid-template-columns: 1fr;
+    }
+}
