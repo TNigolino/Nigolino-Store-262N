@@ -101,4 +101,63 @@ function calcularDesconto(subtotal){
         percentual = percentual + 0.10
     }
     // Os descontos são cumulativos: 5% + 10% = 15%
+    // Exemplo: 200 * 0.15 = 30 reais de desconto
+    return subtotal * percentual
+}
+
+// ===================
+// 5. CALCULAR TOTAL
+// ===================
+
+function calcularTotal(){
+    let subtotal = calcularSubtotal()
+    // Subtrai o desconto do subtotal
+    // Exemplo: 200 - 30 = 170
+    return subtotal - calcularDesconto(subtotal)
+}
+
+// ===================
+// 6. FORMATAR MOEDA
+// ===================
+
+// Recebe um número e devolve um texto em reais
+
+function formatarMoeda(valor){
+     // toLocaleString() é um método do JS
+    // pt-BR Padrão brasileiro
+    // Currency Formatação monetarios
+    // BRL Real Brasileiros
+    return valor.toLocaleString("pt-BR",{
+        style: "currency",
+        currency: "BRL"
+    })
+}
+
+// =======================
+// 7. ATUALIZAR TELA
+// =======================
+
+// Esta função conecta os dados JS ao HTML. Sempre que o carrinho mudar, ela deverá ser executada.
+
+function atualizarTela(){
+    // Localiza o elemento HTML com o id = "lista"
+    // textContent permite alterar o texto de um elemento
+    // As aspas vazias limpam o conteúdo anterior
+    lista.textContent
+    document.getElementById("mensagem").textContent =  ""
+    // Percorre todos os jogos do catálogo
+    for(let i = 0; i < nomes.length; i++){
+        // O operador + também permite juntar textos 
+        // "qtd" + 0 -> "qtd0"
+        // "qtd" + 1 -> "qtd1"
+        // Assim, localizamos o elemento de cada jogo
+        document.getElementById("qtd" + i)
+        .textContent = quantidade[i]
+        // Mostra no carrinho somento os jogos selecionados
+        if(quantidade[i] > 0){
+            // createElement() cria um elemento no HTML
+            // li representa um item de lista
+            let item = document.createElement("lista")
+        }
+    }
 }
