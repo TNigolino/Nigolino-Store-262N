@@ -158,6 +158,32 @@ function atualizarTela(){
             // createElement() cria um elemento no HTML
             // li representa um item de lista
             let item = document.createElement("lista")
+            // Monta o texto com quantidade, nome e preço
+            // Exemplo: 2 x Spider-Man 2 - R$ 499,90
+            item.textContent = quantidade[i] + ' X ' +
+            nomes[i] + ' - ' + formatarMoeda(precos[i] * quantidade[i])
+            // appendChild() adiciona o item da lista
+            lista.appendChild(item)
         }
+    }
+    // Calcula o subtotal utilizando a função já criada 
+    let subtotal = calcularSubtotal()
+    // Verifica se o carrinho está vazio
+    if(subtotal === 0){
+        lista.textContent = "Seu carrinho está vazio."
+    }
+    // Captura o cupom digitado
+    let cupom = document.getElementById("cupom")
+    .value.trim().toUpperCase()
+    // Localiza o elemento que apresentará o aviso
+    let aviso = document.getElementById("avisoCupom")
+    // Verificando o cupons
+    if(cupom === "NIG10"){
+        aviso.textContent = "Cupom válido!"
+    } else if(cupom !== ""){
+        // !== significa diferente de valor ou tipo
+        aviso.textContent = "Cupom inválido"
+    } else {
+        aviso.textContent = ""
     }
 }
