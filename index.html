@@ -6,6 +6,7 @@
     <title>GAMESTDS262N</title> <!---Titulo na aba do navegador--->
     <!---NAO ESQUECA DE CHAMAR O STYLE AQUI!!!--->
     <link rel = "stylesheet" href = "style.css">
+    
 </head>
 <body>
     <!---CABECALHO: APRESENTA IDENTIDADE DO SITE--->
@@ -35,7 +36,7 @@
                 <h3> God of War: Ragnarok </h3>
                 <p class = "preco"> R$229,99 </p>
                 <!---CONTROLES PARA ALTERAR A QUANTIDADE DO PRODUTO--->
-                <div class = "quantidade">
+                <div class = "quantidades">
                     <button onclick = "removerJogo(0)"> - </button>
                         <!---QUANTIDADE ATUALIZADA PELO JS--->
                         <span id = "qtd0"> 0 </span>
@@ -51,7 +52,7 @@
                 <h3> Cyberpunk 2077 </h3>
                 <p class = "preco"> R$189,99 </p>
                 <!---CONTROLES PARA ALTERAR A QUANTIDADE DO PRODUTO--->
-                <div class = "quantidade">
+                <div class = "quantidades">
                     <button onclick = "removerJogo(1)"> - </button>
                         <!---QUANTIDADE ATUALIZADA PELO JS--->
                         <span id = "qtd1"> 0 </span>
@@ -67,7 +68,7 @@
                 <h3> God of War </h3>
                 <p class = "preco"> R$109,99 </p>
                 <!---CONTROLES PARA ALTERAR A QUANTIDADE DO PRODUTO--->
-                <div class = "quantidade">
+                <div class = "quantidades">
                     <button onclick = "removerJogo(2)"> - </button>
                         <!---QUANTIDADE ATUALIZADA PELO JS--->
                         <span id = "qtd2"> 0 </span>
@@ -83,7 +84,7 @@
                 <h3> Spider-man 2 </h3>
                 <p class = "preco"> R$149,99 </p>
                 <!---CONTROLES PARA ALTERAR A QUANTIDADE DO PRODUTO--->
-                <div class = "quantidade">
+                <div class = "quantidades">
                     <button onclick = "removerJogo(3)"> - </button>
                         <!---QUANTIDADE ATUALIZADA PELO JS--->
                         <span id = "qtd3"> 0 </span>
@@ -99,7 +100,7 @@
                 <h3> The Last of Us </h3>
                 <p class = "preco"> R$159,99 </p>
                 <!---CONTROLES PARA ALTERAR A QUANTIDADE DO PRODUTO--->
-                <div class = "quantidade">
+                <div class = "quantidades">
                     <button onclick = "removerJogo(4)"> - </button>
                         <!---QUANTIDADE ATUALIZADA PELO JS--->
                         <span id = "qtd4"> 0 </span>
@@ -115,7 +116,7 @@
                 <h3> Red Dead Redemption 2 </h3>
                 <p class = "preco"> R$99,99 </p>
                 <!---CONTROLES PARA ALTERAR A QUANTIDADE DO PRODUTO--->
-                <div class = "quantidade">
+                <div class = "quantidades">
                     <button onclick = "removerJogo(5)"> - </button>
                         <!---QUANTIDADE ATUALIZADA PELO JS--->
                         <span id = "qtd5"> 0 </span>
@@ -131,7 +132,7 @@
                 <h3> Resident Evil 2 Remake </h3>
                 <p class = "preco"> R$139,99 </p>
                 <!---CONTROLES PARA ALTERAR A QUANTIDADE DO PRODUTO--->
-                <div class = "quantidade">
+                <div class = "quantidades">
                     <button onclick = "removerJogo(6)"> - </button>
                         <!---QUANTIDADE ATUALIZADA PELO JS--->
                         <span id = "qtd6"> 0 </span>
@@ -147,7 +148,7 @@
                 <h3> GTA VI </h3>
                 <p class = "preco"> R$549,99 </p>
                 <!---CONTROLES PARA ALTERAR A QUANTIDADE DO PRODUTO--->
-                <div class = "quantidade">
+                <div class = "quantidades">
                     <button onclick = "removerJogo(7)"> - </button>
                         <!---QUANTIDADE ATUALIZADA PELO JS--->
                         <span id = "qtd7"> 0 </span>
@@ -163,7 +164,7 @@
                 <h3> Assetto Corsa </h3>
                 <p class = "preco"> R$79,99 </p>
                 <!---CONTROLES PARA ALTERAR A QUANTIDADE DO PRODUTO--->
-                <div class = "quantidade">
+                <div class = "quantidades">
                     <button onclick = "removerJogo(8)"> - </button>
                         <!---QUANTIDADE ATUALIZADA PELO JS--->
                         <span id = "qtd8"> 0 </span>
@@ -200,7 +201,7 @@
             </select>
             <!---Valores calculados e atualizados pelo JS--->
             <p> Subtotal: <strong id = "subtotal"> </strong> </p>
-            <p> Desconto: <strong id = "total"> </strong> </p>
+            <p> Desconto: <strong id = "desconto"> </strong> </p>
             <p class = "total"> Total: <strong id = "total"> </strong> </p>
             <!---Executa a função para finalizar a compra--->
             <button onclick = "finalizarCompra()"> Finalizar compra </button>
@@ -208,13 +209,18 @@
             <button class = "secundario" onclick = "limparCarinho()">
                  Limpar carrinho 
             </button>
-            <!---Rodapé: informações complementares do site--->
+            <p id="mensagem" role="status"></p>
+            
+            
+            
+        </section>
+    </main>
+    <!---Rodapé: informações complementares do site--->
             <footer>
                 Projeto para aplicar os conhecimentos da UC2.
             </footer>
             <!---Colocar a chamada do JS aqui--->
-            
-        </section>
-    </main>
+            <script src="script.js"></script>
+    
 </body>
 </html>
